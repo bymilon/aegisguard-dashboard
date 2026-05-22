@@ -1,0 +1,50 @@
+name: 🐛 Bug Report
+description: Report a bug or issue in AegisGuard
+title: "bug: [Short description of the bug]"
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug! Please fill in the details below to help us reproduce and resolve the issue faster.
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: A clear and concise description of what the bug is.
+      placeholder: Describe what happens and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Provide step-by-step instructions to reproduce the behavior.
+      placeholder: |
+        1. Start the server via `bun run dev`
+        2. Navigate to 'New Scan' in the dashboard
+        3. Paste system instructions containing [X]
+        4. Trigger the security scan
+        5. See error [Y]
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment Info
+      description: What environment are you running the application in?
+      placeholder: |
+        - OS: Windows 11 / macOS / Linux
+        - Bun Version: 1.1.26
+        - Node Version (if using fallback): v22.14.0
+        - Browser: Chrome 124 / Firefox 125
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Logs
+      description: Add any screenshots, browser console logs, or terminal outputs that are relevant.
+      placeholder: Drag and drop files, or paste code blocks / logs here.
+    validations:
+      required: false
